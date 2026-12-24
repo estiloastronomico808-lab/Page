@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EA 808 | Estilo Astronómico 808</title>
+<meta name="description" content="Ciencia, arte y oficio mexicano para despertar preguntas desde la infancia.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #0e0e39; color: #ffffff; font-family: Inter, sans-serif; font-size: 18px; line-height: 1.55;
+    text-align: center;
+  }
+  main { max-width: 720px; padding: 48px 24px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .logo { width: 160px; height: 160px; }
+  .logo img { width: 100%; height: 100%; object-fit: contain; }
+  .logo.vacio { display: flex; align-items: center; justify-content: center; border: 2px dashed #c9c5ff; border-radius: 24px; }
+  .logo.vacio::after { content: "Logo"; }
+  .marca { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; }
+  h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.4rem, 8vw, 3.4rem); line-height: 1.08; }
+  p { margin: 0; font-size: 20px; color: #d9d9f5; }
+  .pronto { background: #aa3357; border-radius: 999px; padding: 12px 32px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  
+  <div class="logo">
+    <img src="logo.png" alt="Logo de la marca" onerror="this.parentNode.classList.add('vacio'); this.remove()">
+  </div>
+
+ 
+  <div class="marca">Estilo Astronómico 808</div>
+
+  <h1>El cosmos se explora jugando</h1>
+  <div class="pronto">Muy pronto</div>
+</main>
+</body>
+</html>
